@@ -88,6 +88,7 @@
 * **[AI SEO Playbook](https://contenthacker.com/ai-seo/)** – Practical guide to integrating AI in SEO.
 * **[HubSpot AI Content Guide](https://blog.hubspot.com/marketing/ai-content-marketing)** – Frameworks and examples.
 * **[Awesome Lead Generation](https://github.com/dariubs/awesome-lead-generation)** - A curated list of tools, strategies, playbooks, and resources for generating, qualifying, and converting leads.
+* **[B2B SaaS GEO Checklist](https://mohitvishwakarma.com/blog/generative-engine-optimization-geo-checklist-for-b2b-saas/)** - Practical Generative Engine Optimization checklist tailored for B2B SaaS teams.
 
 ## Communities
 
