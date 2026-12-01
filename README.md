@@ -47,6 +47,7 @@
 * **[WriterZen](https://writerzen.net/)** – Keyword research, clustering, and topic discovery.
 * **[LowFruits](https://lowfruits.io/)** – Helps find long-tail, low-competition keywords.
 * **[Ahrefs Keywords Explorer](https://ahrefs.com/keywords-explorer)** – Explore keyword opportunities.
+* **[google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent)** – Open-source (MIT) Google Trends CLI and MCP server for AI agents with calibrated daily search volume via 59 Google Ads anchors.
 
 ## Content Generation
 
