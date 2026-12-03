@@ -68,6 +68,7 @@
 * **[JetOctopus](https://jetoctopus.com/)** – Cloud-based SEO crawler with insights.
 * **[ContentKing](https://www.contentkingapp.com/)** – Real-time SEO auditing.
 * **[Sitebulb](https://sitebulb.com/)** – Technical audits with visuals and prioritization.
+* **[SearchVitals](https://searchvitals.com)** – SEO and AI visibility audit platform: technical SEO, crawlability, indexing, and AI crawler access checks with free noindex and llms.txt tools.
 
 ## SERP Tracking & Analytics
 
