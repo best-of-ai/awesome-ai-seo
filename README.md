@@ -33,6 +33,7 @@
 * **[MarketMuse](https://www.marketmuse.com/)** – Content planning and optimization with AI scoring.
 * **[Scalenut](https://www.scalenut.com/)** – AI-driven SEO content strategy and generation.
 * **[oohoom](https://www.oohoom.com)** – Get the most out of your GSC and GA4 using AI Assistant and MCP
+* **[Opazu](https://www.opazu.com/)** – Checks whether ChatGPT, Gemini and Perplexity recommend a site for buyer questions (pay per answer, no subscription), with a free AI readiness check and an MCP server and CLI for AI agents.
 
 ## Open-Source Projects
 
