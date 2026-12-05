@@ -61,7 +61,7 @@
 * **[Clearscope](https://www.clearscope.io/)** – On-page optimization with keyword grading.
 * **[Yoast SEO](https://yoast.com/)** – WordPress plugin with AI-enhanced suggestions.
 * **[INK](https://inkforall.com/)** – AI co-writing assistant with optimization metrics.
-
+* **[CitedBy](https://citedby.eu/plans?utm_source=github_best_of_ai_awesome_ai_seo&utm_medium=referral&utm_campaign=swarm_202612&utm_content=cb_20)** – Checks whether Google, Bing and AI assistants can read a site, with a paste-ready fix for each page. Free 10-page check; paid audit from EUR 49.
 ## Technical SEO
 
 * **[Screaming Frog](https://www.screamingfrog.co.uk/seo-spider/)** – Crawling and audit tool.
