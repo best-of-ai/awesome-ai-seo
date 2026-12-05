@@ -75,6 +75,7 @@
 * **[AccuRanker](https://www.accuranker.com/)** – SERP tracking with AI insights.
 * **[Nightwatch](https://nightwatch.io/)** – Search visibility and rank tracking.
 * **[Google Search Console](https://search.google.com/search-console/about)** – Track performance in search (basic AI insights included).
+* **[CitedPulse](https://citedpulse.com/)** – Free AI search visibility (GEO) audit and dual Google + AI rank checker across ChatGPT Search, Perplexity, and Gemini, plus AI crawler and llms.txt tools.
 
 ## Prompt Libraries & Templates
 
