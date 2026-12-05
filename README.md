@@ -94,6 +94,7 @@
 * **[r/SEO](https://www.reddit.com/r/seo/)** – Popular SEO subreddit with AI discussions.
 * **[SEO Signals Lab (Facebook)](https://www.facebook.com/groups/SEOSignalsLab/)** – Community of SEO pros.
 * **[Twitter SEO Influencers](https://twitter.com/search?q=seo)** – Follow trending experts in AI + SEO.
+* **[The GEO Community](https://thegeocommunity.com/)** – Community for learning and testing generative engine optimization (GEO), with practical guides and experiments.
 
 ## Contributing
 
