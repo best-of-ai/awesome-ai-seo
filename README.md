@@ -75,6 +75,7 @@
 * **[AccuRanker](https://www.accuranker.com/)** – SERP tracking with AI insights.
 * **[Nightwatch](https://nightwatch.io/)** – Search visibility and rank tracking.
 * **[Google Search Console](https://search.google.com/search-console/about)** – Track performance in search (basic AI insights included).
+* **[PeekRank](https://peekrank.io/)** – Rank tracking in 36 countries and tracking of whether ChatGPT, Gemini, Google AI Mode and Perplexity mention your brand; also usable from Claude, ChatGPT or Cursor through its MCP server. Pay as you go, with $1 of data free every month.
 
 ## Prompt Libraries & Templates
 
