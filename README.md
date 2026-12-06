@@ -68,7 +68,7 @@
 * **[JetOctopus](https://jetoctopus.com/)** – Cloud-based SEO crawler with insights.
 * **[ContentKing](https://www.contentkingapp.com/)** – Real-time SEO auditing.
 * **[Sitebulb](https://sitebulb.com/)** – Technical audits with visuals and prioritization.
-* **[Sitewalk](https://sitewalkseo.com/)** – Technical SEO audits and monitoring you run from ChatGPT. Full-site checks for indexing, redirects, schema and AI crawler access, with email alerts for new serious problems.
+* **[Sitewalk](https://sitewalkseo.com/)** – Technical SEO audits that run inside ChatGPT, with monitoring that emails you when a new serious problem appears.
 
 ## SERP Tracking & Analytics
 
