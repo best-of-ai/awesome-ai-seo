@@ -40,6 +40,7 @@
 * **[GPTSEO](https://github.com/gptseo/gptseo)** – AI SEO tool for generating articles and optimizing titles/meta.
 * **[Keyword Clustering Tool (Python)](https://github.com/AndreiMikhalevich/KeywordClustering)** – Cluster keywords using embeddings.
 * **[GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker)** – Open-source, local-first AI visibility dashboard. Track brand mentions across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok. BYOK, self-hosted, free, with visibility scoring, citation analysis, and competitor battlecards.
+* **[Chadix Local SEO MCP](https://github.com/iamdannyveiga/chadix-local-seo-mcp)** – Open-source MCP server and CLI for local SEO & AI search visibility audits, Google Maps 61-pin benchmarks, and SSRF-safe AI readiness checks.
 
 ## Keyword Research & Clustering
 
