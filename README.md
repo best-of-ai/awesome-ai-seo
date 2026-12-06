@@ -54,6 +54,7 @@
 * **[Writesonic](https://writesonic.com/)** – Long-form AI writing for SEO.
 * **[Copy.ai](https://www.copy.ai/)** – Generate SEO meta descriptions, intros, and more.
 * **[Content at Scale](https://contentatscale.ai/)** – Fully automated long-form SEO blog generation.
+* **[Kling AI](https://kling.ai/)** – Generative AI video and visual asset platform with an official OAuth 2.1 MCP server for video SEO, blog embeds, and social creatives.
 
 ## SEO Auditing & On-Page Optimization
 
