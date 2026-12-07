@@ -24,6 +24,7 @@
 * **[What is AI SEO?](https://surferseo.com/blog/ai-in-seo/)** – A practical introduction to how AI is transforming SEO.
 * **[Moz Blog](https://moz.com/blog)** – Insights on SEO strategies, tools, and AI usage.
 * **[Search Engine Journal](https://www.searchenginejournal.com/)** – Industry updates and AI SEO news.
+* **[search.tools](https://search.tools/)** – Free directory of open-source AI-search/GEO and SEO tools, MCP servers and agent skills, each linked to its repo.
 
 ## AI SEO Platforms
 
