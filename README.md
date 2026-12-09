@@ -35,6 +35,8 @@
 * **[oohoom](https://www.oohoom.com)** – Get the most out of your GSC and GA4 using AI Assistant and MCP
 
 ## Open-Source Projects
+- [llms-txt-aeo-checker](https://github.com/ectoplasma44-beep/llms-txt-aeo-checker) - Stdlib-only Python CLI (MIT, open source) that audits robots.txt, the policy for 8 AI crawlers, sitemap.xml, llms.txt and JSON-LD in one command, with a score out of 100.
+
 
 * **[seo-analyzer](https://github.com/stevenbenner/seo-analyzer)** – Command-line SEO audit tool.
 * **[GPTSEO](https://github.com/gptseo/gptseo)** – AI SEO tool for generating articles and optimizing titles/meta.
