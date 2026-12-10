@@ -40,6 +40,7 @@
 * **[GPTSEO](https://github.com/gptseo/gptseo)** – AI SEO tool for generating articles and optimizing titles/meta.
 * **[Keyword Clustering Tool (Python)](https://github.com/AndreiMikhalevich/KeywordClustering)** – Cluster keywords using embeddings.
 * **[GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker)** – Open-source, local-first AI visibility dashboard. Track brand mentions across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok. BYOK, self-hosted, free, with visibility scoring, citation analysis, and competitor battlecards.
+* **[SEO & GEO Auditor (open-backlink-kit)](https://github.com/Alexanderhe1212/open-backlink-kit)** – Zero-dependency MIT 13-point SEO & GEO auditor across [Chrome Web Store](https://chromewebstore.google.com/detail/seo-geo-auditor/cjihiidjikglbemcjnkmfgnmgihmkcfo), Edge Add-ons, `npx` CLI, and a 7-tool stdio MCP server (raw HTML vs rendered DOM, JSON-LD, llms.txt, AI crawler checks).
 
 ## Keyword Research & Clustering
 
