@@ -61,6 +61,7 @@
 * **[Clearscope](https://www.clearscope.io/)** – On-page optimization with keyword grading.
 * **[Yoast SEO](https://yoast.com/)** – WordPress plugin with AI-enhanced suggestions.
 * **[INK](https://inkforall.com/)** – AI co-writing assistant with optimization metrics.
+* **[MandAPI GEO](https://geoseo.app/en)** – Free page-level SEO and AI-search readiness audit with evidence, fix priorities and exportable reports.
 
 ## Technical SEO
 
