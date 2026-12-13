@@ -40,6 +40,8 @@
 * **[GPTSEO](https://github.com/gptseo/gptseo)** – AI SEO tool for generating articles and optimizing titles/meta.
 * **[Keyword Clustering Tool (Python)](https://github.com/AndreiMikhalevich/KeywordClustering)** – Cluster keywords using embeddings.
 * **[GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker)** – Open-source, local-first AI visibility dashboard. Track brand mentions across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok. BYOK, self-hosted, free, with visibility scoring, citation analysis, and competitor battlecards.
+* **[SEO MCP](https://github.com/CancelYourSaas/seo-mcp)** – Free, MIT MCP server for Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling, and AI-readiness / AI-visibility checks across ChatGPT, Claude, and Perplexity. Runs locally.
+* **[Publishr](https://github.com/CancelYourSaas/publishr-mcp)** – Free, MIT MCP server that writes, scores, and publishes SEO articles to WordPress, Ghost, Notion, Shopify, HubSpot, or a webhook from Claude. Runs locally.
 
 ## Keyword Research & Clustering
 
