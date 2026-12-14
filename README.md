@@ -36,6 +36,7 @@
 
 ## Open-Source Projects
 
+* **[aeo-audit](https://github.com/eliaseffects/aeo-audit)** – Open-source stdlib-only CLI for testing business citations across AI answer engines, paired with a free 5-second live [SEO & AEO grader](https://realityshiftingtech.com/free-audit).
 * **[seo-analyzer](https://github.com/stevenbenner/seo-analyzer)** – Command-line SEO audit tool.
 * **[GPTSEO](https://github.com/gptseo/gptseo)** – AI SEO tool for generating articles and optimizing titles/meta.
 * **[Keyword Clustering Tool (Python)](https://github.com/AndreiMikhalevich/KeywordClustering)** – Cluster keywords using embeddings.
