@@ -68,6 +68,7 @@
 * **[JetOctopus](https://jetoctopus.com/)** – Cloud-based SEO crawler with insights.
 * **[ContentKing](https://www.contentkingapp.com/)** – Real-time SEO auditing.
 * **[Sitebulb](https://sitebulb.com/)** – Technical audits with visuals and prioritization.
+* **[MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html)** – Free, no-signup checker for AI bot access rules (GPTBot, OAI-SearchBot, Google-Extended, PerplexityBot, Bytespider).
 
 ## SERP Tracking & Analytics
 
