@@ -67,6 +67,7 @@
 * **[Screaming Frog](https://www.screamingfrog.co.uk/seo-spider/)** – Crawling and audit tool.
 * **[JetOctopus](https://jetoctopus.com/)** – Cloud-based SEO crawler with insights.
 * **[ContentKing](https://www.contentkingapp.com/)** – Real-time SEO auditing.
+* **[FactsForAI](https://factsforai.com)** – Free check of what AI answer engines say about a local business (hours, address, phone, services), with ready-to-paste JSON-LD, robots.txt and llms.txt fixes; also a free remote MCP server.
 * **[Sitebulb](https://sitebulb.com/)** – Technical audits with visuals and prioritization.
 
 ## SERP Tracking & Analytics
