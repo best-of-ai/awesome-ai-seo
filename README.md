@@ -68,6 +68,7 @@
 * **[JetOctopus](https://jetoctopus.com/)** – Cloud-based SEO crawler with insights.
 * **[ContentKing](https://www.contentkingapp.com/)** – Real-time SEO auditing.
 * **[Sitebulb](https://sitebulb.com/)** – Technical audits with visuals and prioritization.
+* **[Grizwick AEO Spider](https://gracker.ai/grizwick-aeo-spider)** – Desktop crawler that audits sites for AI search readiness (AI crawler access, schema, JS-dependent content).
 
 ## SERP Tracking & Analytics
 
