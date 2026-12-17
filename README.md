@@ -61,6 +61,7 @@
 * **[Clearscope](https://www.clearscope.io/)** – On-page optimization with keyword grading.
 * **[Yoast SEO](https://yoast.com/)** – WordPress plugin with AI-enhanced suggestions.
 * **[INK](https://inkforall.com/)** – AI co-writing assistant with optimization metrics.
+* **[AIGCWhy GEO Audit](https://aigcwhy.com/geo-audit/)** – Free online Generative Engine Optimization (GEO) auditor checking robots.txt rules for 29 AI crawlers, Schema/structured data, entity signals, and AI citation readiness.
 
 ## Technical SEO
 
