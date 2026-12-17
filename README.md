@@ -68,6 +68,7 @@
 * **[JetOctopus](https://jetoctopus.com/)** – Cloud-based SEO crawler with insights.
 * **[ContentKing](https://www.contentkingapp.com/)** – Real-time SEO auditing.
 * **[Sitebulb](https://sitebulb.com/)** – Technical audits with visuals and prioritization.
+* **[SearchBastion](https://searchbastion.com/en)** – Technical SEO, GEO/AEO readiness, and click-quality platform with 17+ free no-signup diagnostic tools (SEO audit, GEO checker, robots.txt AI-bot evaluator, llms.txt & schema generators).
 
 ## SERP Tracking & Analytics
 
