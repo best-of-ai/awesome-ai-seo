@@ -74,6 +74,7 @@
 * **[SE Ranking](https://seranking.com/)** – AI and machine learning tools for keyword tracking.
 * **[AccuRanker](https://www.accuranker.com/)** – SERP tracking with AI insights.
 * **[Nightwatch](https://nightwatch.io/)** – Search visibility and rank tracking.
+* **[showsinai](https://showsinai.com/)** – Free AI visibility checker: paste ChatGPT, Perplexity, Gemini or AI Overview answers to count brand mentions, cited domains and competitors. Also free llms.txt and AI crawler checkers.
 * **[Google Search Console](https://search.google.com/search-console/about)** – Track performance in search (basic AI insights included).
 
 ## Prompt Libraries & Templates
