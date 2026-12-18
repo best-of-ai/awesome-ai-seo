@@ -40,6 +40,7 @@
 * **[GPTSEO](https://github.com/gptseo/gptseo)** – AI SEO tool for generating articles and optimizing titles/meta.
 * **[Keyword Clustering Tool (Python)](https://github.com/AndreiMikhalevich/KeywordClustering)** – Cluster keywords using embeddings.
 * **[GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker)** – Open-source, local-first AI visibility dashboard. Track brand mentions across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok. BYOK, self-hosted, free, with visibility scoring, citation analysis, and competitor battlecards.
+* **[AI Search Visibility Benchmarks 2026](https://github.com/lsyu9/ai-search-visibility-benchmarks-2026)** – Open CC-BY-4.0 empirical dataset (Zenodo DOI `10.5281/zenodo.25267294`) measuring ChatGPT Search and Google Gemini recommendations across 580+ CMS NPI-verified U.S. local healthcare and beauty practices, with reproducible prompt catalogs and JSON-LD schema templates.
 
 ## Keyword Research & Clustering
 
