@@ -33,6 +33,7 @@
 * **[MarketMuse](https://www.marketmuse.com/)** – Content planning and optimization with AI scoring.
 * **[Scalenut](https://www.scalenut.com/)** – AI-driven SEO content strategy and generation.
 * **[oohoom](https://www.oohoom.com)** – Get the most out of your GSC and GA4 using AI Assistant and MCP
+* **[Cytd](https://www.cytd.ai/)** – Managed AI visibility platform that checks brand mentions and citations across ChatGPT, Gemini, Perplexity and Copilot, then does the monthly content and listing fixes behind the score.
 
 ## Open-Source Projects
 
