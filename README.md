@@ -30,6 +30,7 @@
 * **[Surfer SEO](https://surferseo.com/)** – Content and SERP analyzer using AI.
 * **[Outranking](https://outranking.io/)** – Research, outline, write, and optimize SEO content with AI.
 * **[NeuronWriter](https://neuronwriter.com/)** – Semantic keyword and NLP-based content editor.
+* **[Amarkos](https://amarkos.com/)** – Agentic SEO and GEO marketing software with link building, AI search visibility tracking, and a white-label API.
 * **[MarketMuse](https://www.marketmuse.com/)** – Content planning and optimization with AI scoring.
 * **[Scalenut](https://www.scalenut.com/)** – AI-driven SEO content strategy and generation.
 * **[oohoom](https://www.oohoom.com)** – Get the most out of your GSC and GA4 using AI Assistant and MCP
