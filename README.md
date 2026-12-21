@@ -33,6 +33,7 @@
 * **[MarketMuse](https://www.marketmuse.com/)** – Content planning and optimization with AI scoring.
 * **[Scalenut](https://www.scalenut.com/)** – AI-driven SEO content strategy and generation.
 * **[oohoom](https://www.oohoom.com)** – Get the most out of your GSC and GA4 using AI Assistant and MCP
+* **[Citelyn](https://citelyn.com/)** - AI search visibility and GEO platform that tracks ChatGPT, Google AI Mode, Gemini, and Perplexity citations, drafts fact-checked pages, and exposes a remote MCP server.
 
 ## Open-Source Projects
 
