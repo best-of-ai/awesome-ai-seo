@@ -68,6 +68,7 @@
 * **[JetOctopus](https://jetoctopus.com/)** – Cloud-based SEO crawler with insights.
 * **[ContentKing](https://www.contentkingapp.com/)** – Real-time SEO auditing.
 * **[Sitebulb](https://sitebulb.com/)** – Technical audits with visuals and prioritization.
+* **[LLMsReady](https://llmsready.mayleaf.dev/)** – Free live GEO, `llms.txt`, and 14-AI-crawler `robots.txt` auditor with auto-generated `llms.txt` and open-source CLI.
 
 ## SERP Tracking & Analytics
 
