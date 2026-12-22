@@ -68,6 +68,7 @@
 * **[JetOctopus](https://jetoctopus.com/)** – Cloud-based SEO crawler with insights.
 * **[ContentKing](https://www.contentkingapp.com/)** – Real-time SEO auditing.
 * **[Sitebulb](https://sitebulb.com/)** – Technical audits with visuals and prioritization.
+* **[MultiLipi Free SEO & AI/GEO Tools](https://multilipi.com/tools)** - Suite of 10+ free tools for SEO analysis, Schema.org markup, hreflang checks, robots.txt, sitemaps, canonical tags, and llms.txt generation.
 
 ## SERP Tracking & Analytics
 
