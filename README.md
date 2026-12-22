@@ -28,6 +28,7 @@
 ## AI SEO Platforms
 
 * **[Surfer SEO](https://surferseo.com/)** – Content and SERP analyzer using AI.
+* **[PostEverywhere](https://posteverywhere.ai)** – Multi-platform social media scheduler and AI-assisted content distribution across LinkedIn, X, Instagram, TikTok, YouTube, Threads, Pinterest, and Facebook.
 * **[Outranking](https://outranking.io/)** – Research, outline, write, and optimize SEO content with AI.
 * **[NeuronWriter](https://neuronwriter.com/)** – Semantic keyword and NLP-based content editor.
 * **[MarketMuse](https://www.marketmuse.com/)** – Content planning and optimization with AI scoring.
