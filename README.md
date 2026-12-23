@@ -68,6 +68,7 @@
 * **[JetOctopus](https://jetoctopus.com/)** – Cloud-based SEO crawler with insights.
 * **[ContentKing](https://www.contentkingapp.com/)** – Real-time SEO auditing.
 * **[Sitebulb](https://sitebulb.com/)** – Technical audits with visuals and prioritization.
+* **[The Visibility Bureau robots.txt checker](https://thevisibilitybureau.com/tools/robots-checker/)** - Free checker that finds AI crawler groups in robots.txt that drop your wildcard rules.
 
 ## SERP Tracking & Analytics
 
