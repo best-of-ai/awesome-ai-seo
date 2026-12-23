@@ -68,6 +68,7 @@
 * **[JetOctopus](https://jetoctopus.com/)** – Cloud-based SEO crawler with insights.
 * **[ContentKing](https://www.contentkingapp.com/)** – Real-time SEO auditing.
 * **[Sitebulb](https://sitebulb.com/)** – Technical audits with visuals and prioritization.
+* **[Kinetix ScholarlyArticle Schema Generator](https://kinetix.software/tools/scholarly-article-schema)** – Free browser-based generator for ScholarlyArticle JSON-LD and Google Scholar citation_* meta tags.
 
 ## SERP Tracking & Analytics
 
