@@ -53,7 +53,7 @@
 * **[Jasper](https://www.jasper.ai/)** – AI writing assistant with SEO templates.
 * **[Writesonic](https://writesonic.com/)** – Long-form AI writing for SEO.
 * **[Copy.ai](https://www.copy.ai/)** – Generate SEO meta descriptions, intros, and more.
-* **[Content at Scale](https://contentatscale.ai/)** – Fully automated long-form SEO blog generation.
+* **[BrandWell](https://brandwell.ai/)** – Formerly Content at Scale. Plans and creates search content and tracks how a brand appears in AI answers.
 
 ## SEO Auditing & On-Page Optimization
 
