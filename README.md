@@ -75,6 +75,7 @@
 * **[AccuRanker](https://www.accuranker.com/)** – SERP tracking with AI insights.
 * **[Nightwatch](https://nightwatch.io/)** – Search visibility and rank tracking.
 * **[Google Search Console](https://search.google.com/search-console/about)** – Track performance in search (basic AI insights included).
+* **[Am I the Answer](https://amitheanswer.com)** – AI visibility audit tool that tests how ChatGPT, Perplexity, Google AI Overviews, and Claude mention and cite a business, with scored reports and fix lists.
 
 ## Prompt Libraries & Templates
 
