@@ -68,6 +68,7 @@
 * **[JetOctopus](https://jetoctopus.com/)** – Cloud-based SEO crawler with insights.
 * **[ContentKing](https://www.contentkingapp.com/)** – Real-time SEO auditing.
 * **[Sitebulb](https://sitebulb.com/)** – Technical audits with visuals and prioritization.
+* **[Firecrawl](https://firecrawl.dev)** – Web Search, Scrape, Crawl, Map, and Monitor into clean Markdown or structured data for technical SEO audits, paired with SEO, search trend, and backlink data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/marketing) and the [firecrawl/skills](https://github.com/firecrawl/skills) SEO Audit skill.
 
 ## SERP Tracking & Analytics
 
