@@ -33,6 +33,7 @@
 * **[MarketMuse](https://www.marketmuse.com/)** – Content planning and optimization with AI scoring.
 * **[Scalenut](https://www.scalenut.com/)** – AI-driven SEO content strategy and generation.
 * **[oohoom](https://www.oohoom.com)** – Get the most out of your GSC and GA4 using AI Assistant and MCP
+* **[Verpeak](https://verpeak.com)** – AI search visibility, Shopping tracking, and code-ready site fix packs across 10 AI engines, plus 9 free no-login crawler and schema tools.
 
 ## Open-Source Projects
 
