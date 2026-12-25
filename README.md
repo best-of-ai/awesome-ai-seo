@@ -68,6 +68,7 @@
 * **[JetOctopus](https://jetoctopus.com/)** – Cloud-based SEO crawler with insights.
 * **[ContentKing](https://www.contentkingapp.com/)** – Real-time SEO auditing.
 * **[Sitebulb](https://sitebulb.com/)** – Technical audits with visuals and prioritization.
+- [SignalForge llms.txt & GEO Checker](https://signalforgeapps.com/tools/llms-txt-checker/) - Free, no-signup checker for /llms.txt, /llms-full.txt, AI crawler rules in robots.txt, and sitemap.xml with a 0-100 readiness score.
 
 ## SERP Tracking & Analytics
 
