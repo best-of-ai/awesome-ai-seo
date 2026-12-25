@@ -88,6 +88,7 @@
 * **[AI SEO Playbook](https://contenthacker.com/ai-seo/)** – Practical guide to integrating AI in SEO.
 * **[HubSpot AI Content Guide](https://blog.hubspot.com/marketing/ai-content-marketing)** – Frameworks and examples.
 * **[Awesome Lead Generation](https://github.com/dariubs/awesome-lead-generation)** - A curated list of tools, strategies, playbooks, and resources for generating, qualifying, and converting leads.
+- [How to Use UGC for AEO & AI Search (10-Platform Crawler Audit)](https://neougc.com/blog/how-to-use-ugc-for-aeo-geo-brand-discovery) - Empirical robots.txt audit across 10 UGC platforms for ChatGPT, Perplexity, Claude, and Googlebot, plus dual-publish AEO templates.
 
 ## Communities
 
