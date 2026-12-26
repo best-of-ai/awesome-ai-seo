@@ -61,6 +61,7 @@
 * **[Clearscope](https://www.clearscope.io/)** – On-page optimization with keyword grading.
 * **[Yoast SEO](https://yoast.com/)** – WordPress plugin with AI-enhanced suggestions.
 * **[INK](https://inkforall.com/)** – AI co-writing assistant with optimization metrics.
+* **[RankCLI AI Visibility Check](https://rankcli.dev/tools/ai-visibility)** – Asks ChatGPT, Claude, Gemini and Perplexity buyer questions and shows which sites they name and cite. Free.
 
 ## Technical SEO
 
