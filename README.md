@@ -41,6 +41,8 @@
 * **[Keyword Clustering Tool (Python)](https://github.com/AndreiMikhalevich/KeywordClustering)** – Cluster keywords using embeddings.
 * **[GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker)** – Open-source, local-first AI visibility dashboard. Track brand mentions across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok. BYOK, self-hosted, free, with visibility scoring, citation analysis, and competitor battlecards.
 
+* **[GEO Citation X-Ray & MCP](https://github.com/XingMXTeam/geo-citation-xray-mcp)** – Free live AI recommendation X-Ray web app ([maoxunxing.com/ai/geo-health-check](https://maoxunxing.com/ai/geo-health-check/)) and Official Remote MCP server (`io.github.XingMXTeam/geo-citation-xray-mcp`) for Shopify & SaaS sites, plus an [open 28-brand AI Search Readiness Benchmark](https://github.com/XingMXTeam/ai-search-readiness-benchmark).
+
 ## Keyword Research & Clustering
 
 * **[KeywordInsights](https://keywordinsights.ai/)** – AI-powered keyword clustering and SERP analysis.
