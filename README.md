@@ -40,6 +40,7 @@
 * **[GPTSEO](https://github.com/gptseo/gptseo)** – AI SEO tool for generating articles and optimizing titles/meta.
 * **[Keyword Clustering Tool (Python)](https://github.com/AndreiMikhalevich/KeywordClustering)** – Cluster keywords using embeddings.
 * **[GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker)** – Open-source, local-first AI visibility dashboard. Track brand mentions across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok. BYOK, self-hosted, free, with visibility scoring, citation analysis, and competitor battlecards.
+* **[Cloudflare Edge Shield](https://github.com/pluginmd/cloudflare-edge-shield)** – Open-source (MIT) Cloudflare Workers edge anti-scraping and fake-bot defense designed for zero impact on SEO, AI SEO (GEO/AEO), and Agentic SEO. Uses `request.cf.verifiedBotCategory` for a 0ms fast-path for verified search engines, AI platform bots (OpenAI, Anthropic, Perplexity, Google AI, Apple, Meta AI), AI agents, PageSpeed, and public manifests (`/llms.txt`, `/.well-known/*`), while blocking spoofed bots and scrapers at 0ms with 64-shard Durable Object RAM counters, honeypots, and Turnstile/SHA-256 PoW.
 
 ## Keyword Research & Clustering
 
