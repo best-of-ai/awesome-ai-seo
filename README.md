@@ -68,6 +68,7 @@
 * **[JetOctopus](https://jetoctopus.com/)** – Cloud-based SEO crawler with insights.
 * **[ContentKing](https://www.contentkingapp.com/)** – Real-time SEO auditing.
 * **[Sitebulb](https://sitebulb.com/)** – Technical audits with visuals and prioritization.
+* **[geo-tools](https://github.com/geoxuexi/geo-tools)** – Zero-dependency CLI that audits AI crawler rules, llms.txt, sitemaps, JSON-LD, and initial HTML.
 
 ## SERP Tracking & Analytics
 
