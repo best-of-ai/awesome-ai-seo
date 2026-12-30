@@ -33,6 +33,7 @@
 * **[MarketMuse](https://www.marketmuse.com/)** – Content planning and optimization with AI scoring.
 * **[Scalenut](https://www.scalenut.com/)** – AI-driven SEO content strategy and generation.
 * **[oohoom](https://www.oohoom.com)** – Get the most out of your GSC and GA4 using AI Assistant and MCP
+- [PulseAgent](https://pulseagent.io) - Free instant AI Search Visibility (GEO) & AI buyer-readiness auditor with public domain leaderboard, competitor citation tracking, and open-source MCP server.
 
 ## Open-Source Projects
 
