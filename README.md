@@ -33,7 +33,8 @@
 * **[MarketMuse](https://www.marketmuse.com/)** – Content planning and optimization with AI scoring.
 * **[Scalenut](https://www.scalenut.com/)** – AI-driven SEO content strategy and generation.
 * **[oohoom](https://www.oohoom.com)** – Get the most out of your GSC and GA4 using AI Assistant and MCP
-
+* **[Gainwide](https://gainwide.com)** – Free login-free 4-dimension AI crawler readability checker (robots.txt, Cloudflare WAF/403/402, raw HTML vs JS, JSON-LD), ChatGPT/Perplexity/Gemini GEO visibility check, and 5 free client-side tools (llms.txt, AI robots.txt, JSON-LD & GEO prompt generators).
+  
 ## Open-Source Projects
 
 * **[seo-analyzer](https://github.com/stevenbenner/seo-analyzer)** – Command-line SEO audit tool.
