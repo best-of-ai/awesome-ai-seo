@@ -68,6 +68,7 @@
 * **[JetOctopus](https://jetoctopus.com/)** – Cloud-based SEO crawler with insights.
 * **[ContentKing](https://www.contentkingapp.com/)** – Real-time SEO auditing.
 * **[Sitebulb](https://sitebulb.com/)** – Technical audits with visuals and prioritization.
+* **[OES DIGITAL AI Bot & llms.txt Suite](https://oesalgo.com/ai-bot-access-checker-hk.html)** – Free 13-bot AI crawler checker, `robots.txt` generator, and bilingual `llms.txt` builder.
 
 ## SERP Tracking & Analytics
 
