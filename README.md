@@ -33,6 +33,7 @@
 * **[MarketMuse](https://www.marketmuse.com/)** – Content planning and optimization with AI scoring.
 * **[Scalenut](https://www.scalenut.com/)** – AI-driven SEO content strategy and generation.
 * **[oohoom](https://www.oohoom.com)** – Get the most out of your GSC and GA4 using AI Assistant and MCP
+* **[WareRushAI](https://warerushai.com)** – 18-language AI product SEO optimizer and comparison-shopping feed engine for Google Merchant Center, Árukereső, Heureka, Idealo, Compari, and Ceneo.
 
 ## Open-Source Projects
 
