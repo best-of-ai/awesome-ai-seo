@@ -24,6 +24,7 @@
 * **[What is AI SEO?](https://surferseo.com/blog/ai-in-seo/)** – A practical introduction to how AI is transforming SEO.
 * **[Moz Blog](https://moz.com/blog)** – Insights on SEO strategies, tools, and AI usage.
 * **[Search Engine Journal](https://www.searchenginejournal.com/)** – Industry updates and AI SEO news.
+- [SERP AI](https://neocortexai.in/serp-ai) - Chrome extension to analyze Google Search Results (SERPs) with AI, track keyword rankings, and uncover competitor content gaps in real-time.
 
 ## AI SEO Platforms
 
